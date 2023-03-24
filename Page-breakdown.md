@@ -9,6 +9,7 @@ The survey has to contain specific items, down below I've specified which HTML e
 - Course name _h1_
 - Teachers _input type='checkbox'_
 - Choose dates _input type='radio'_
+
 Rating on a scale of 1-10 from:
 - Lesson material (how difficult is it) _input type='radio'_
 - Explanation (how clearly is it explained) _input type='radio'_
